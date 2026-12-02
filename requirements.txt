@@ -1,0 +1,9 @@
+# Self CFO 第一阶段依赖（全部轻量，无重型框架）
+duckdb>=1.1,<2        # 本地单文件数据库
+pandas>=2.0,<3        # 账单解析与数据处理
+numpy>=1.26,<3        # 数值计算
+scipy>=1.11,<2        # MPT 约束优化（用户已确认允许）
+openpyxl>=3.1,<4      # 微信 xlsx 账单 / Excel 导出
+streamlit>=1.37,<2    # 交互看板
+requests>=2.31,<3     # DeepSeek API（OpenAI 兼容）
+pytest>=8,<9          # 模块验证

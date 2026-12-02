@@ -1,0 +1,11 @@
+# 本地数据与缓存
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.duckdb
+*.duckdb.wal
+
+# 密钥绝不入库（.env 仅本地使用，勿提交）
+.env
